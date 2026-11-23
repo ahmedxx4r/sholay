@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sholay | حلول الذكاء الاصطناعي والأتمتة وتطوير البرمجيات للشركات</title>
+<meta name="description" content="Sholay تساعد الشركات على أتمتة عملياتها وبناء شات بوت ووكلاء صوتيين وتطوير مواقع وتطبيقات وربط الأنظمة.">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Sholay | حلول الذكاء الاصطناعي والأتمتة للشركات">
+<meta property="og:description" content="نبني حلول ذكاء اصطناعي وأتمتة وبرمجيات مخصصة للشركات.">
+<meta property="og:image" content="sholay-og.png">
+<meta property="og:type" content="website">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#141210;--surface:#1e1b17;--text:#f4ecdb;--muted:#b3a994;--line:#383229;--gold:#fabc3f;--gold-d:#fabc3f;--char:#1a1714;--char-t:#f6efdf;--gold-l:#fdcf6b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="light"]{--bg:#faf6ec;--surface:#fffdf7;--text:#23201b;--muted:#6a6358;--line:#e5dcc8;--gold:#c98f1f;--gold-d:#8f6516;--gold-l:#fabc3f}
+*{box-sizing:border-box}html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Cairo,Tahoma,"Segoe UI",sans-serif;line-height:1.9;font-size:17px}
+a{color:inherit;text-decoration:none}
+.w{max-width:1080px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:var(--char);color:var(--char-t);border-bottom:1px solid #3a352c}
+header .w{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.logo{font-weight:800;font-size:22px;color:var(--gold-l)}
+nav{display:flex;gap:20px;font-size:15px}nav a:hover,nav a.on{color:var(--gold-l)}
+.mb{display:none;background:none;border:1px solid #6b5e40;color:var(--char-t);border-radius:8px;padding:4px 12px;font:inherit;cursor:pointer}
+.btn{display:inline-block;background:var(--gold);color:#1b1710;font-weight:700;padding:11px 24px;border-radius:8px;border:0;font:inherit;font-weight:700;cursor:pointer}
+.btn:hover{background:var(--gold-l)}.btn.o{background:none;color:var(--char-t);border:1px solid #6b5e40}
+.hero{background:var(--char);color:var(--char-t);padding:64px 0 72px}
+.hero.s{padding:44px 0 48px}
+.hero h1{font-size:clamp(27px,5vw,44px);line-height:1.5;margin:0 0 14px;font-weight:800;max-width:780px}
+.hero h1 span{color:var(--gold-l)}.hero p{max-width:660px;color:#d6ccb6;margin:0 0 24px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.crumb{font-size:14px;color:#b9ae94;margin-bottom:10px}.crumb a:hover{color:var(--gold-l)}
+section{padding:56px 0}.alt{background:var(--surface);border-block:1px solid var(--line)}
+h2{font-size:clamp(23px,3.4vw,31px);margin:0 0 8px;font-weight:800}
+.lead{color:var(--muted);max-width:640px;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;display:block}
+a.card:hover{border-color:var(--gold)}
+.card h3{margin:0 0 6px;font-size:18px;color:var(--gold-d)}.card p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.8}
+.more{display:inline-block;margin-top:8px;font-size:14px;color:var(--gold-d);font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;counter-reset:s}
+.step{padding:18px 4px;border-top:3px solid var(--gold)}
+.step:before{counter-increment:s;content:"0" counter(s);font-weight:800;font-size:26px;color:var(--gold-d)}
+.step h3{margin:2px 0;font-size:18px}.step p{margin:0;color:var(--muted);font-size:15.5px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+ul.l{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+ul.l li{padding-inline-start:26px;position:relative}
+ul.l li:before{content:"";position:absolute;inset-inline-start:0;top:.7em;width:10px;height:10px;border-radius:50%;background:var(--gold)}
+.demo{border:1px dashed var(--gold);border-radius:12px;padding:18px;background:var(--bg)}
+.tag{display:inline-block;background:var(--gold);color:#1b1710;font-size:13px;font-weight:700;padding:1px 10px;border-radius:99px;margin-bottom:10px}
+.msg{padding:9px 14px;border-radius:12px;margin:8px 0;font-size:15px;max-width:88%;line-height:1.7}
+.u{background:var(--line);margin-inline-start:auto}.b{background:var(--char);color:var(--char-t)}
+.note{font-size:13px;color:var(--muted);margin:10px 0 0}
+.cta{background:var(--char);color:var(--char-t);text-align:center;padding:48px 0}
+.cta h2{margin-bottom:16px}
+form{display:grid;gap:12px;max-width:640px}
+label{font-size:15px;font-weight:600;display:grid;gap:4px}
+input,select,textarea{font:inherit;font-weight:400;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--text);width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+#out{display:none;white-space:pre-wrap;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px;font-size:15px;max-width:640px;font-family:inherit}
+footer{background:var(--char);color:#bdb29a;padding:28px 0;font-size:14px}
+footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}footer a:hover{color:var(--gold-l)}
+.pg{display:none}.pg.on{display:block}
+@media(max-width:800px){.two{grid-template-columns:1fr}.mb{display:block}header .btn{display:none}
+nav{display:none;position:absolute;top:60px;inset-inline:0;background:var(--char);flex-direction:column;gap:0;padding:8px 20px 16px;border-bottom:1px solid #3a352c}
+nav.open{display:flex}nav a{padding:10px 0}.hero{padding:44px 0 52px}section{padding:44px 0}}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="logo" href="#home" aria-label="Sholay"><img src="sholay-logo-2x.png" alt="Sholay" style="height:34px;width:auto;display:block"></a>
+<nav id="nav"><a href="#home" data-n="home">الرئيسية</a><a href="#services" data-n="services">الخدمات</a><a href="#process" data-n="process">طريقة العمل</a><a href="#about" data-n="about">من نحن</a><a href="#contact" data-n="contact">تواصل</a></nav>
+<button class="mb" id="mb" aria-label="القائمة">القائمة</button>
+<a class="btn" href="#contact" style="padding:7px 16px;font-size:15px">اطلب مشروعك</a></div></header>
+
+<main>
+<div class="pg" id="p-home">
+<div class="hero"><div class="w"><img src="sholay-logo-2x.png" alt="" style="height:72px;width:auto;display:block;margin-bottom:22px"><h1>نحوّل العمليات المتكررة في شركتك إلى <span>أنظمة تعمل تلقائيًا</span></h1>
+<p>نبني حلول ذكاء اصطناعي وأتمتة وبرمجيات مخصصة للشركات: ردّ على العملاء، متابعة مبيعات، قراءة مستندات، وربط الأدوات التي تستخدمها يوميًا في نظام واحد.</p>
+<div class="row"><a class="btn" href="#contact">ناقش مشروعك معنا</a><a class="btn o" href="#services">استعرض الخدمات</a></div></div></div>
+<section><div class="w"><h2>خدماتنا</h2><p class="lead">اختر الخدمة لتعرف ما نبنيه بالتحديد ولمن تناسب.</p><div class="grid" id="hg"></div></div></section>
+<section class="alt"><div class="w"><h2>كيف نعمل</h2><p class="lead">أربع خطوات واضحة من أول نقاش حتى التشغيل.</p><div class="steps" id="hs"></div><a class="more" href="#process">تفاصيل طريقة العمل ←</a></div></section>
+<div class="cta"><div class="w"><h2>عندك عملية تريد تحسينها؟</h2><a class="btn" href="#contact">اطلب مناقشة مشروعك</a></div></div>
+</div>
+
+<div class="pg" id="p-services">
+<div class="hero s"><div class="w"><div class="crumb"><a href="#home">الرئيسية</a> / الخدمات</div><h1>الخدمات</h1><p>كل خدمة تُصمَّم حسب طريقة عمل شركتك، وليست قالبًا جاهزًا يُكرَّر.</p></div></div>
+<section><div class="w"><div class="grid" id="sg"></div></div></section>
+</div>
+
+<div class="pg" id="p-process">
+<div class="hero s"><div class="w"><div class="crumb"><a href="#home">الرئيسية</a> / طريقة العمل</div><h1>طريقة العمل</h1><p>نبدأ بمشكلة محددة، ونتوسع عندما تثبت الفائدة.</p></div></div>
+<section><div class="w"><div class="steps" id="ps"></div></div></section>
+<section class="alt"><div class="w two"><div><h2>ماذا نحتاج منك؟</h2><ul class="l"><li>وصف للعملية التي تريد تحسينها</li><li>الأدوات والأنظمة المستخدمة حاليًا</li><li>شخص من فريقك يراجع النتائج في كل مرحلة</li></ul></div>
+<div><h2>ماذا تحصل عليه؟</h2><ul class="l"><li>نطاق عمل مكتوب قبل البدء</li><li>تسليم على مراحل قابلة للمراجعة</li><li>تدريب لفريقك على استخدام الحل</li></ul></div></div></section>
+<div class="cta"><div class="w"><h2>جاهز لبدء النقاش؟</h2><a class="btn" href="#contact">اطلب مشروعك</a></div></div>
+</div>
+
+<div class="pg" id="p-about">
+<div class="hero s"><div class="w"><div class="crumb"><a href="#home">الرئيسية</a> / من نحن</div><h1>عن Sholay</h1></div></div>
+<section><div class="w" style="max-width:760px"><p>Sholay شركة تقدم حلول الذكاء الاصطناعي والأتمتة وتطوير البرمجيات للشركات. نجمع بين بناء البرمجيات وفهم سير العمل داخل النشاط، حتى يكون الحل مناسبًا لطريقة عملكم، لا العكس.</p><p>نفضّل البدء بمشكلة محددة وقابلة للقياس، ثم التوسع عند ثبوت الفائدة.</p></div></section>
+<section class="alt"><div class="w"><h2>كيف نفكر في العمل</h2><div class="grid">
+<div class="card"><h3>وضوح قبل التنفيذ</h3><p>نكتب النطاق والمخرجات قبل أي برمجة حتى لا تتفاجأ بالنتيجة.</p></div>
+<div class="card"><h3>حلول تناسب نشاطك</h3><p>نبدأ من عملياتك الفعلية وأدواتك الحالية، لا من قالب جاهز.</p></div>
+<div class="card"><h3>إشراف بشري</h3><p>الذكاء الاصطناعي يتولى المتكرر، وفريقك يتدخل في الحالات التي تحتاج قرارًا.</p></div></div></div></section>
+<div class="cta"><div class="w"><h2>دعنا نسمع عن مشروعك</h2><a class="btn" href="#contact">تواصل معنا</a></div></div>
+</div>
+
+<div class="pg" id="p-contact">
+<div class="hero s"><div class="w"><div class="crumb"><a href="#home">الرئيسية</a> / تواصل</div><h1>اطلب مناقشة مشروعك</h1><p>اكتب نبذة قصيرة عن نشاطك وما تريد تحسينه، وسنراجعها ونتواصل معك لمناقشة الخطوة المناسبة.</p></div></div>
+<section><div class="w"><form id="f">
+<label>الاسم<input name="n" required autocomplete="name"></label>
+<label>الشركة أو النشاط<input name="c"></label>
+<label>الخدمة التي تهمك<select name="s" id="sel"></select></label>
+<label>وصف المشروع<textarea name="d" rows="4" required></textarea></label>
+<button class="btn" type="submit">جهّز ملخص الطلب</button></form>
+<pre id="out" dir="rtl"></pre><p class="note" id="hint" style="display:none">انسخ الملخص وأرسله عبر قناة التواصل الرسمية للشركة.</p></div></section>
+</div>
+
+<div id="sv"></div>
+</main>
+<footer><div class="w"><span>© Sholay — جميع الحقوق محفوظة</span><span><a href="#services">الخدمات</a> · <a href="#process">طريقة العمل</a> · <a href="#about">من نحن</a> · <a href="#contact">تواصل</a></span></div></footer>
+
+<script>
+var S=[
+["chatbot","شات بوت للعملاء","يجيب عن أسئلة العملاء المتكررة على موقعك أو واتساب، ويحوّل الحالات المعقدة إلى فريقك.",
+["الرد على الأسئلة المتكررة عن الخدمات والمواعيد والطلبات","الاعتماد على محتوى شركتك نفسه كمصدر للإجابات","تحويل المحادثة إلى موظف عند الحاجة","تسجيل بيانات العميل وطلبه في نظامك"],
+["شركات تتلقى أسئلة متشابهة كل يوم","أنشطة تستقبل طلباتها عبر واتساب أو الموقع"]],
+["voice","وكلاء صوتيون","مساعد يتحدث ويفهم المكالمات: يستقبل الاستفسارات ويسجّل ما دار فيها.",
+["استقبال المكالمات الواردة والرد على الاستفسارات الأساسية","حجز المواعيد وتسجيل بيانات المتصل","تلخيص المكالمة وحفظها في نظامك","تحويل المكالمة إلى موظف عند الحاجة"],
+["أنشطة تعتمد على المكالمات في الحجز أو الاستفسار","فرق لا تستطيع الرد على كل مكالمة في وقتها"]],
+["automation","أتمتة العمليات والمبيعات","تسجيل العملاء المحتملين وإرسال المتابعات وتحديث الصفقات دون إدخال يدوي.",
+["تجميع العملاء المحتملين من القنوات المختلفة في مكان واحد","إرسال رسائل المتابعة في توقيتها","تحديث حالة الصفقة تلقائيًا","تنبيه الفريق عندما يحتاج عميل إلى تدخل"],
+["فرق مبيعات تضيع وقتها في التسجيل والمتابعة اليدوية","شركات تريد رؤية واضحة لمراحل البيع"]],
+["data","تحليل البيانات واستخراج المستندات","قراءة الفواتير والعقود والنماذج وتحويلها إلى بيانات منظمة وتقارير.",
+["استخراج الحقول المهمة من المستندات وحفظها في جدول أو نظام","مراجعة الاستثناءات بواسطة موظف قبل الاعتماد","لوحات وتقارير تلخص أرقام نشاطك","تنظيف البيانات وتوحيد صيغها"],
+["أنشطة تتعامل مع كميات كبيرة من الورق أو ملفات PDF","فرق تعدّ التقارير يدويًا كل أسبوع أو شهر"]],
+["web","تطوير المواقع والتطبيقات","مواقع وتطبيقات ولوحات إدارة مبنية حسب احتياج النشاط، سريعة وسهلة الصيانة.",
+["مواقع تعريفية ومتاجر ومنصات حجز","لوحات إدارة لمتابعة الطلبات والعملاء","تطبيقات داخلية لتبسيط عمل الفريق","نشر المشروع وصيانته بعد الإطلاق"],
+["شركات تحتاج حضورًا رقميًا واضحًا","أنشطة لا تناسبها الأدوات الجاهزة"]],
+["integration","ربط الأنظمة","ربط المحاسبة وإدارة العملاء والمتجر وأدوات المراسلة حتى تتبادل البيانات تلقائيًا.",
+["ربط الأنظمة عبر واجهاتها البرمجية","مزامنة الطلبات والعملاء والمخزون بين الأدوات","إلغاء النسخ اليدوي للبيانات بين البرامج","مراقبة الربط وتنبيه الفريق عند حدوث خطأ"],
+["شركات تستخدم عدة برامج منفصلة","فرق تكرر إدخال البيانات نفسها في أكثر من مكان"]],
+["ux","تصميم تجربة المستخدم","واجهات واضحة تقلل خطوات العميل وتجعل الوصول إلى المطلوب أسهل.",
+["مراجعة رحلة العميل وتحديد مواضع التعثر","تصميم شاشات وصفحات واضحة وسهلة على الموبايل","تبسيط النماذج وخطوات الطلب","اختبار التصميم قبل التنفيذ"],
+["مواقع وتطبيقات يترك الزائر فيها دون إتمام الطلب","شركات تعيد تصميم منتج قائم"]],
+["seo","تحسين محركات البحث","هيكلة المحتوى وسرعة الموقع وكلماته المفتاحية ليظهر لمن يبحث عن خدماتك.",
+["مراجعة فنية للموقع وسرعته وبنيته","بحث عن الكلمات التي يستخدمها عملاؤك","تحسين عناوين الصفحات ووصفها ومحتواها","تتبع الزيارات وتقرير بما تغيّر"],
+["مواقع لا تظهر في نتائج البحث كما يجب","شركات تريد عملاء من البحث على الإنترنت"]]];
+var P=[["نفهم نشاطك","نسأل عن العملية التي تريد تحسينها، والأدوات المستخدمة، وما تعتبره نجاحًا."],["نقترح الحل","نحدد النطاق والخطوات وما سيُبنى أولًا، قبل بدء التنفيذ."],["نبني ونختبر","ننفّذ على مراحل ونعرض لك النتائج لتراجعها وتعدّل عليها."],["نشغّل ونتابع","نطلق الحل، ندرّب فريقك عليه، ونحسّنه بناءً على الاستخدام الفعلي."]];
+var $=function(i){return document.getElementById(i)};
+$("hg").innerHTML=$("sg").innerHTML=S.map(function(s){return '<a class="card" href="#'+s[0]+'"><h3>'+s[1]+'</h3><p>'+s[2]+'</p><span class="more">اعرف أكثر ←</span></a>'}).join("");
+var st=P.map(function(p){return '<div class="step"><h3>'+p[0]+'</h3><p>'+p[1]+'</p></div>'}).join("");
+$("hs").innerHTML=$("ps").innerHTML=st;
+$("sel").innerHTML=S.map(function(s){return '<option value="'+s[1]+'">'+s[1]+'</option>'}).join("")+'<option>لا أعرف بعد</option>';
+var demo='<div class="demo"><span class="tag">نموذج توضيحي</span><div class="msg u">هل يوجد موعد متاح يوم الأحد؟</div><div class="msg b">أهلًا بك. المواعيد المتاحة الأحد: ١٠ صباحًا أو ٢ مساءً. أيهما يناسبك؟</div><div class="msg u">٢ مساءً</div><div class="msg b">تم تسجيل طلبك، وسيؤكده أحد أعضاء الفريق.</div><p class="note">محادثة مكتوبة لشرح الفكرة فقط، وليست منتجًا يعمل أو نتيجة من عميل حقيقي.</p></div>';
+$("sv").innerHTML=S.map(function(s){
+var li=function(a){return '<ul class="l">'+a.map(function(x){return '<li>'+x+'</li>'}).join("")+'</ul>'};
+var o=S.filter(function(x){return x[0]!=s[0]}).slice(0,3).map(function(x){return '<a class="card" href="#'+x[0]+'"><h3>'+x[1]+'</h3><p>'+x[2]+'</p></a>'}).join("");
+return '<div class="pg" id="p-'+s[0]+'" data-t="'+s[1]+'"><div class="hero s"><div class="w"><div class="crumb"><a href="#home">الرئيسية</a> / <a href="#services">الخدمات</a> / '+s[1]+'</div><h1>'+s[1]+'</h1><p>'+s[2]+'</p><a class="btn" href="#contact" data-s="'+s[1]+'">اطلب هذه الخدمة</a></div></div>'+
+'<section><div class="w two"><div><h2>ماذا نبني</h2>'+li(s[3])+'</div><div><h2>لمن تناسب</h2>'+li(s[4])+(s[0]=="chatbot"?'<div style="margin-top:20px">'+demo+'</div>':'')+'</div></div></section>'+
+'<section class="alt"><div class="w"><h2>خدمات أخرى</h2><div class="grid">'+o+'</div></div></section></div>'}).join("");
+var T="Sholay | ";
+function go(){var h=(location.hash||"#home").slice(1),p=$("p-"+h)||$("p-home");if(!$("p-"+h))h="home";
+document.querySelectorAll(".pg").forEach(function(e){e.classList.toggle("on",e===p)});
+document.querySelectorAll("nav a").forEach(function(a){var n=a.dataset.n;a.classList.toggle("on",n==h||(n=="services"&&p.dataset.t))});
+var names={home:"حلول الذكاء الاصطناعي والأتمتة",services:"الخدمات",process:"طريقة العمل",about:"من نحن",contact:"تواصل"};
+document.title=T+(p.dataset.t||names[h]);$("nav").classList.remove("open");window.scrollTo(0,0)}
+window.addEventListener("hashchange",go);go();
+$("mb").onclick=function(){$("nav").classList.toggle("open")};
+document.addEventListener("click",function(e){var a=e.target.closest("[data-s]");if(a)$("sel").value=a.dataset.s});
+$("f").addEventListener("submit",function(e){e.preventDefault();var d=new FormData(e.target);
+var t="طلب مناقشة مشروع\nالاسم: "+d.get("n")+"\nالنشاط: "+(d.get("c")||"—")+"\nالخدمة: "+d.get("s")+"\nالوصف: "+d.get("d");
+$("out").textContent=t;$("out").style.display="block";$("hint").style.display="block";try{navigator.clipboard.writeText(t)}catch(x){}});
+</script>
+</body>
+</html>
